@@ -66,16 +66,16 @@ Contoh body JSON untuk POST:
 ## Screenshot Project 1
 
 Halaman Utama
-![Halaman Utama](screenshots/halaman-utama.png)
+![Halaman Utama](screenshots/halaman-utama.png.png)
 
 Halaman Detail Informasi
-![Halaman Detail](screenshots/halaman-detail.png)
+![Halaman Detail](screenshots/halaman-detail.png.png)
 
 Halaman Login
 ![Halaman Login](screenshots/halaman-login.png)
 
 Halaman Registrasi
-![Halaman Registrasi](screenshots/halaman-registrasi.png)
+![Halaman Registrasi](screenshots/halaman-registerasi.png)
 
 Halaman Menu Utama
 ![Halaman Menu](screenshots/halaman-menu.png)
@@ -83,17 +83,17 @@ Halaman Menu Utama
 ## Hasil uji Project 2 (Postman / Bruno)
 
 GET semua barang
-![GET semua](screenshots/api-get-semua.png)
+![GET semua](screenshots/ambil-semua-barang.png)
 
 POST tambah barang
-![POST](screenshots/api-post.png)
+![POST](screenshots/tambah-barang.png)
 
 PUT ubah barang
-![PUT](screenshots/api-put.png)
+![PUT](screenshots/ubah-barang.png)
 
 DELETE hapus barang
-![DELETE](screenshots/api-delete.png)
+![DELETE](screenshots/hapus-barang.png)
 
 ---
 
-@Copyright by NPM_ANDA_NAMA_MAHASISWA_KELAS_ANDA
+@Copyright by 25552011096_TAUFIK-HIDAYAT_TIF-RP-24B
