@@ -1,0 +1,120 @@
+:root {
+    --hijau: #1a3d33;
+    --lime: #d9f57c;
+    --bg: #f8f8f2;
+    --sage: #eceee6;
+    --garis: #dfe3d9;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background: var(--bg);
+    color: #1f2a26;
+}
+
+a { color: var(--hijau); }
+
+.brand {
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+    color: var(--hijau);
+    text-decoration: none;
+}
+
+/* Navbar */
+.sewaja-nav { background: var(--bg); border-bottom: 1px solid var(--garis); }
+.sewaja-nav .nav-link { color: #55645d; }
+.sewaja-nav .nav-link.active { color: var(--hijau); font-weight: 700; }
+
+/* Button */
+.btn-sewaja { background: var(--hijau); color: #fff; border: 0; }
+.btn-sewaja:hover { background: #12302a; color: #fff; }
+.btn-outline-dark { color: var(--hijau); border-color: #c5ccc0; }
+.btn-outline-dark:hover { background: var(--hijau); color: #fff; }
+
+/* Typography */
+.hero-title, .section-title { color: var(--hijau); letter-spacing: -0.03em; line-height: 1.1; }
+.hero-title { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+.section-title { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; }
+
+/* Hero */
+.hero-panel {
+    background: var(--hijau);
+    color: #fff;
+    border-radius: 24px;
+    padding: 2.5rem;
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.hero-icons { font-size: 4.5rem; display: flex; gap: 1.2rem; margin-bottom: auto; }
+
+/* Information cards (Halaman Utama) */
+.info-card {
+    display: block;
+    height: 100%;
+    background: #fff;
+    border: 1px solid var(--garis);
+    border-radius: 16px;
+    padding: 1.5rem;
+    color: #1f2a26;
+    text-decoration: none;
+}
+.info-card:hover { border-color: var(--hijau); color: #1f2a26; }
+
+/* Steps */
+.step-num { font-size: 2.25rem; font-weight: 300; color: var(--hijau); }
+
+/* CTA band */
+.cta-band { background: var(--lime); border-radius: 24px; color: var(--hijau); }
+
+/* Footer */
+.sewaja-footer { background: var(--hijau); color: #dbe5df; padding: 2.5rem 0; margin-top: 3rem; }
+.sewaja-footer .brand { color: #fff; }
+
+/* Login & register */
+.auth-row { min-height: 80vh; }
+.auth-side { background: var(--hijau); color: #fff; }
+.auth-side .tagline { color: var(--lime); }
+.auth-form { width: 100%; max-width: 420px; }
+.form-control:focus, .form-check-input:focus {
+    border-color: var(--hijau);
+    box-shadow: 0 0 0 0.2rem rgba(26, 61, 51, 0.15);
+}
+.form-check-input:checked { background-color: var(--hijau); border-color: var(--hijau); }
+
+/* Menu katalog */
+.search { max-width: 380px; }
+.product-card {
+    background: #fff;
+    border: 1px solid var(--garis);
+    border-radius: 16px;
+    overflow: hidden;
+    height: 100%;
+}
+.product-img {
+    position: relative;
+    height: 200px;
+    background: var(--sage);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4.5rem;
+}
+.badge-tersedia {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #fff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+}
+.price { font-size: 1.2rem; font-weight: 700; color: var(--hijau); }
+
+@media (max-width: 991px) {
+    .hero-panel { min-height: 220px; }
+}

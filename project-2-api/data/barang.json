@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nama": "Sony Alpha A6400",
+        "kategori": "Kamera & gadget",
+        "harga_per_hari": 150000,
+        "status": "Tersedia",
+        "ikon": "📷"
+    },
+    {
+        "id": 2,
+        "nama": "Tenda dome 4 orang",
+        "kategori": "Outdoor & camping",
+        "harga_per_hari": 75000,
+        "status": "Tersedia",
+        "ikon": "⛺"
+    },
+    {
+        "id": 3,
+        "nama": "Proyektor Epson EB-E01",
+        "kategori": "Perlengkapan acara",
+        "harga_per_hari": 175000,
+        "status": "Tersedia",
+        "ikon": "📽️"
+    },
+    {
+        "id": 4,
+        "nama": "JBL PartyBox 110",
+        "kategori": "Perlengkapan acara",
+        "harga_per_hari": 200000,
+        "status": "Tersedia",
+        "ikon": "🔊"
+    },
+    {
+        "id": 5,
+        "nama": "Bor cordless Bosch",
+        "kategori": "Alat rumah & kerja",
+        "harga_per_hari": 60000,
+        "status": "Tersedia",
+        "ikon": "🔧"
+    },
+    {
+        "id": 6,
+        "nama": "Vacuum cleaner Karcher",
+        "kategori": "Alat rumah & kerja",
+        "harga_per_hari": 85000,
+        "status": "Tersedia",
+        "ikon": "🧹"
+    }
+]
